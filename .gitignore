@@ -1,0 +1,15 @@
+# Root-level ignores
+.venv/
+
+# Dependency directories
+**/node_modules/
+
+# Python cache
+**/__pycache__/
+*.pyc
+
+# OS/Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
